@@ -1,0 +1,18 @@
+.group {
+  display: flex;
+  align-items: center;
+}
+
+.groupedAvatar {
+  margin-left: var(--avatar-spacing, -0.5rem);
+  border: 2px solid #ffffff;
+  transition: transform 0.2s ease;
+}
+
+.groupedAvatar:hover {
+  transform: translateY(-0.25rem);
+}
+
+.groupedAvatar:first-child {
+  margin-left: 0;
+} 

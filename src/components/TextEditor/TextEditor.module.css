@@ -1,0 +1,50 @@
+.text-editor-root {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+}
+.text-editor-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  background: #f1f5f9;
+  border-radius: 6px;
+  padding: 8px 8px 4px 8px;
+  border: 1px solid #e2e8f0;
+}
+.text-editor-toolbar button,
+.text-editor-toolbar select,
+.text-editor-toolbar input[type="color"] {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.15s, border 0.15s;
+}
+.text-editor-toolbar button:hover,
+.text-editor-toolbar select:hover {
+  background: #e0e7ef;
+}
+.text-editor-toolbar select {
+  min-width: 80px;
+}
+.text-editor-content {
+  min-height: 200px;
+  background: #fff;
+  outline: none;
+  font-size: 1rem;
+  font-family: inherit;
+  resize: vertical;
+  overflow: auto;
+}
+.text-editor-content img {
+  max-width: 100%;
+  height: auto;
+  resize: both;
+  display: inline-block;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  margin: 4px 0;
+}

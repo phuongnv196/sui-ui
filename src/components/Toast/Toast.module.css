@@ -1,0 +1,153 @@
+/* Toast container */
+.toast {
+  position: fixed;
+  min-width: 300px;
+  max-width: 500px;
+  background: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  margin: 0.5rem;
+  overflow: hidden;
+  animation: slideIn 0.3s ease-out forwards;
+  z-index: 1000;
+}
+
+/* Content layout */
+.content {
+  display: flex;
+  align-items: flex-start;
+  padding: 1rem;
+  gap: 0.75rem;
+}
+
+.message {
+  flex: 1;
+  margin-right: 0.5rem;
+}
+
+.title {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.icon {
+  flex-shrink: 0;
+  width: 1.5rem;
+  height: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Close button */
+.closeButton {
+  background: none;
+  border: none;
+  font-size: 1.25rem;
+  line-height: 1;
+  padding: 0.25rem;
+  cursor: pointer;
+  color: #64748b;
+  transition: all 0.2s ease-in-out;
+  border-radius: 0.375rem;
+  flex-shrink: 0;
+}
+
+.closeButton:hover {
+  color: #0f172a;
+  background-color: #f1f5f9;
+}
+
+/* Progress bar */
+.progressBar {
+  height: 3px;
+  background: currentColor;
+  opacity: 0.4;
+  transition: width linear;
+}
+
+/* Variants */
+.variant-success {
+  background-color: #ecfdf5;
+  border-left: 4px solid #059669;
+  color: #065f46;
+}
+
+.variant-error {
+  background-color: #fef2f2;
+  border-left: 4px solid #dc2626;
+  color: #991b1b;
+}
+
+.variant-warning {
+  background-color: #fffbeb;
+  border-left: 4px solid #d97706;
+  color: #92400e;
+}
+
+.variant-info {
+  background-color: #eff6ff;
+  border-left: 4px solid #3b82f6;
+  color: #1e40af;
+}
+
+/* Positions */
+.position-top-right {
+  top: 0;
+  right: 0;
+}
+
+.position-top-left {
+  top: 0;
+  left: 0;
+}
+
+.position-bottom-right {
+  bottom: 0;
+  right: 0;
+}
+
+.position-bottom-left {
+  bottom: 0;
+  left: 0;
+}
+
+.position-top-center {
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.position-bottom-center {
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Animations */
+@keyframes slideIn {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive design */
+@media (max-width: 640px) {
+  .toast {
+    width: calc(100% - 2rem);
+    max-width: none;
+    margin: 1rem;
+  }
+
+  .position-top-center,
+  .position-bottom-center {
+    left: 0;
+    transform: none;
+    width: calc(100% - 2rem);
+  }
+} 

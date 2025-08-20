@@ -1,0 +1,45 @@
+# Development files
+src/
+public/
+.vscode/
+node_modules/
+
+# Config files
+vite.config.ts
+vite.config.lib.ts
+tsconfig.json
+tsconfig.app.json
+tsconfig.node.json
+eslint.config.js
+
+# Development assets
+index.html
+.env*
+
+# Documentation (keep only package README)
+README.md
+
+# Build artifacts (except dist/)
+.cache/
+.parcel-cache/
+
+# Tests
+**/*.test.ts
+**/*.test.tsx
+**/*.spec.ts
+**/*.spec.tsx
+__tests__/
+coverage/
+
+# IDE files
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore

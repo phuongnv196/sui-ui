@@ -1,0 +1,86 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: baseline;
+}
+
+.rounded {
+  border-radius: 0.25rem;
+}
+
+.pill {
+  border-radius: 9999px;
+}
+
+/* Solid variants */
+.badge-solid.badge-primary {
+  background-color: #4f46e5;
+  color: white;
+}
+
+.badge-solid.badge-secondary {
+  background-color: #64748b;
+  color: white;
+}
+
+.badge-solid.badge-success {
+  background-color: #10b981;
+  color: white;
+}
+
+.badge-solid.badge-info {
+  background-color: #38bdf8;
+  color: white;
+}
+
+.badge-solid.badge-warning {
+  background-color: #f59e0b;
+  color: white;
+}
+
+.badge-solid.badge-danger {
+  background-color: #ef4444;
+  color: white;
+}
+
+/* Outline variants */
+.badge-outline {
+  background-color: transparent;
+  border: 1px solid;
+}
+
+.badge-outline.badge-primary {
+  border-color: #4f46e5;
+  color: #4f46e5;
+}
+
+.badge-outline.badge-secondary {
+  border-color: #64748b;
+  color: #64748b;
+}
+
+.badge-outline.badge-success {
+  border-color: #10b981;
+  color: #10b981;
+}
+
+.badge-outline.badge-info {
+  border-color: #38bdf8;
+  color: #38bdf8;
+}
+
+.badge-outline.badge-warning {
+  border-color: #f59e0b;
+  color: #f59e0b;
+}
+
+.badge-outline.badge-danger {
+  border-color: #ef4444;
+  color: #ef4444;
+} 

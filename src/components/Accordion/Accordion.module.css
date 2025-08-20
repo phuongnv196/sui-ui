@@ -1,0 +1,146 @@
+.accordion {
+  width: 100%;
+  border-radius: 0.5rem;
+}
+
+/* Variants */
+.variant-outline {
+  border: 1px solid #e2e8f0;
+}
+
+.variant-filled {
+  background-color: #f8fafc;
+}
+
+.variant-ghost {
+  background: transparent;
+}
+
+/* Item */
+.item {
+  border-bottom: 1px solid transparent;
+}
+
+.hasBottomBorder {
+  border-bottom-color: #e2e8f0;
+}
+
+.item.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Trigger button */
+.trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  text-align: left;
+  background: none;
+  border: none;
+  padding: 1rem;
+  cursor: pointer;
+  color: #1f2937;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.trigger:focus, .trigger:focus-visible {
+  outline: none;
+}
+
+.trigger:hover:not(:disabled) {
+  background-color: #f8fafc;
+}
+
+.variant-filled .trigger:hover:not(:disabled) {
+  background-color: #f1f5f9;
+}
+
+.variant-ghost .trigger:hover:not(:disabled) {
+  background-color: #f8fafc;
+}
+
+/* Title */
+.title {
+  flex: 1;
+}
+
+/* Icon */
+.icon {
+  display: flex;
+  align-items: center;
+  color: #64748b;
+  transition: transform 0.2s ease;
+}
+
+.chevron {
+  transform: rotate(0deg);
+}
+
+.expanded .chevron {
+  transform: rotate(180deg);
+}
+
+/* Content */
+.content {
+  transition: all 0.2s ease-in-out;
+}
+
+.contentInner {
+  padding: 0 1rem 1rem;
+  color: #64748b;
+}
+
+/* Sizes */
+.size-sm .trigger {
+  padding: 0.75rem;
+  font-size: 0.875rem;
+}
+
+.size-sm .contentInner {
+  padding: 0 0.75rem 0.75rem;
+  font-size: 0.875rem;
+}
+
+.size-md .trigger {
+  padding: 1rem;
+  font-size: 1rem;
+}
+
+.size-md .contentInner {
+  padding: 0 1rem 1rem;
+  font-size: 1rem;
+}
+
+.size-lg .trigger {
+  padding: 1.25rem;
+  font-size: 1.125rem;
+}
+
+.size-lg .contentInner {
+  padding: 0 1.25rem 1.25rem;
+  font-size: 1.125rem;
+}
+
+/* First and last items border radius for outline variant */
+.variant-outline .item:first-child .trigger {
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+}
+
+.variant-outline .item:last-child .trigger {
+  border-bottom-left-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+}
+
+.variant-outline .item:last-child {
+  border-bottom: none;
+}
+
+/* Animation for content */
+.content {
+  transition: height 0.2s ease-in-out, opacity 0.2s ease-in-out;
+} 

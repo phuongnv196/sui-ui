@@ -1,0 +1,155 @@
+.alert {
+  position: relative;
+  padding: 1rem;
+  border-radius: 0.375rem;
+  margin-bottom: 1rem;
+}
+
+.alertContent {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.alertBody {
+  flex: 1;
+}
+
+.alertTitle {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.alertText {
+  line-height: 1.5;
+}
+
+.icon {
+  flex-shrink: 0;
+  margin-top: 0.125rem;
+}
+
+.closeButton {
+  background: transparent;
+  border: none;
+  padding: 0.25rem;
+  margin: -0.25rem -0.25rem -0.25rem auto;
+  cursor: pointer;
+  font-size: 1.25rem;
+  line-height: 1;
+  opacity: 0.5;
+  transition: opacity 0.15s;
+  border-radius: 0.25rem;
+}
+
+.closeButton:hover {
+  opacity: 0.75;
+}
+
+.closeButton:focus, .closeButton:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.2);
+  opacity: 0.75;
+}
+
+/* Solid variants */
+.alert-solid.alert-primary {
+  background-color: #4f46e5;
+  color: white;
+}
+
+.alert-solid.alert-secondary {
+  background-color: #64748b;
+  color: white;
+}
+
+.alert-solid.alert-success {
+  background-color: #10b981;
+  color: white;
+}
+
+.alert-solid.alert-info {
+  background-color: #38bdf8;
+  color: white;
+}
+
+.alert-solid.alert-warning {
+  background-color: #f59e0b;
+  color: white;
+}
+
+.alert-solid.alert-danger {
+  background-color: #ef4444;
+  color: white;
+}
+
+/* Outline variants */
+.alert-outline {
+  background-color: transparent;
+  border: 1px solid;
+}
+
+.alert-outline.alert-primary {
+  border-color: #4f46e5;
+  color: #4f46e5;
+}
+
+.alert-outline.alert-secondary {
+  border-color: #64748b;
+  color: #64748b;
+}
+
+.alert-outline.alert-success {
+  border-color: #10b981;
+  color: #10b981;
+}
+
+.alert-outline.alert-info {
+  border-color: #38bdf8;
+  color: #38bdf8;
+}
+
+.alert-outline.alert-warning {
+  border-color: #f59e0b;
+  color: #f59e0b;
+}
+
+.alert-outline.alert-danger {
+  border-color: #ef4444;
+  color: #ef4444;
+}
+
+/* Subtle variants */
+.alert-subtle {
+  background-color: transparent;
+}
+
+.alert-subtle.alert-primary {
+  background-color: #4f46e510;
+  color: #4f46e5;
+}
+
+.alert-subtle.alert-secondary {
+  background-color: #64748b10;
+  color: #64748b;
+}
+
+.alert-subtle.alert-success {
+  background-color: #10b98110;
+  color: #10b981;
+}
+
+.alert-subtle.alert-info {
+  background-color: #38bdf810;
+  color: #38bdf8;
+}
+
+.alert-subtle.alert-warning {
+  background-color: #f59e0b10;
+  color: #f59e0b;
+}
+
+.alert-subtle.alert-danger {
+  background-color: #ef444410;
+  color: #ef4444;
+} 

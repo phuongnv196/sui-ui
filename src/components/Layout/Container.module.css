@@ -1,0 +1,43 @@
+.container {
+  width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: 1rem;
+  padding-left: 1rem;
+  box-sizing: border-box;
+}
+
+.fluid {
+  max-width: none;
+}
+
+/* Responsive max-widths */
+@media (min-width: 576px) {
+  .max-sm {
+    max-width: 540px;
+  }
+}
+
+@media (min-width: 768px) {
+  .max-md {
+    max-width: 720px;
+  }
+}
+
+@media (min-width: 992px) {
+  .max-lg {
+    max-width: 960px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .max-xl {
+    max-width: 1140px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .max-xxl {
+    max-width: 1320px;
+  }
+} 

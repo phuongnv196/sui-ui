@@ -1,0 +1,98 @@
+.trigger {
+  display: inline-block;
+  cursor: pointer;
+}
+
+.tooltip {
+  z-index: 1000;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.25;
+  white-space: pre-wrap;
+  word-break: break-word;
+  pointer-events: none;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(8px);
+}
+
+/* Colors */
+.tooltip-primary {
+  background-color: rgba(79, 70, 229, 0.95);
+  color: white;
+}
+
+.tooltip-secondary {
+  background-color: rgba(100, 116, 139, 0.95);
+  color: white;
+}
+
+.tooltip-success {
+  background-color: rgba(16, 185, 129, 0.95);
+  color: white;
+}
+
+.tooltip-info {
+  background-color: rgba(56, 189, 248, 0.95);
+  color: white;
+}
+
+.tooltip-warning {
+  background-color: rgba(245, 158, 11, 0.95);
+  color: white;
+}
+
+.tooltip-danger {
+  background-color: rgba(239, 68, 68, 0.95);
+  color: white;
+}
+
+/* Arrows */
+.arrow-top::before,
+.arrow-bottom::before,
+.arrow-left::before,
+.arrow-right::before {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: inherit;
+  border: inherit;
+  transform: rotate(45deg);
+  pointer-events: none;
+  box-shadow: inherit;
+}
+
+.arrow-top::before {
+  bottom: -5px;
+  left: 50%;
+  margin-left: -4px;
+  border-top: none;
+  border-left: none;
+}
+
+.arrow-bottom::before {
+  top: -5px;
+  left: 50%;
+  margin-left: -4px;
+  border-bottom: none;
+  border-right: none;
+}
+
+.arrow-left::before {
+  right: -5px;
+  top: 50%;
+  margin-top: -4px;
+  border-left: none;
+  border-bottom: none;
+}
+
+.arrow-right::before {
+  left: -5px;
+  top: 50%;
+  margin-top: -4px;
+  border-right: none;
+  border-top: none;
+} 

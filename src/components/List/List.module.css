@@ -1,0 +1,156 @@
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+/* Variants */
+.variant-default {
+  background-color: transparent;
+}
+
+.variant-bordered {
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.variant-elevated {
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+}
+
+/* List Item */
+.item {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  color: #1e293b;
+  transition: all 0.2s ease-in-out;
+  position: relative;
+}
+
+/* Spacing Variants */
+.spacing-compact .item {
+  padding: 0.5rem 0.75rem;
+}
+
+.spacing-normal .item {
+  padding: 0.75rem 1rem;
+}
+
+.spacing-relaxed .item {
+  padding: 1rem 1.25rem;
+}
+
+/* Size Variants */
+.size-sm {
+  font-size: 0.875rem;
+}
+
+.size-md {
+  font-size: 1rem;
+}
+
+.size-lg {
+  font-size: 1.125rem;
+}
+
+/* Icon */
+.icon {
+  display: flex;
+  align-items: center;
+  margin-right: 1rem;
+  flex-shrink: 0;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Action */
+.action {
+  display: flex;
+  align-items: center;
+  margin-left: 1rem;
+  flex-shrink: 0;
+}
+
+/* Divider */
+.divider {
+  height: 1px;
+  background-color: #e2e8f0;
+  margin: 0;
+}
+
+/* Hoverable */
+.hoverable .item:not(.disabled):hover {
+  background-color: #f8fafc;
+}
+
+.variant-elevated.hoverable .item:not(.disabled):hover {
+  background-color: #f1f5f9;
+}
+
+/* Selectable */
+.selectable .item:not(.disabled) {
+  cursor: pointer;
+}
+
+.selectable .item:not(.disabled):hover {
+  background-color: #f1f5f9;
+}
+
+.selectable .item.selected {
+  background-color: #e0e7ff;
+  color: #4f46e5;
+}
+
+.selectable .item.selected:hover {
+  background-color: #c7d2fe;
+}
+
+/* Disabled State */
+.item.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* Focus State */
+.item:focus {
+  outline: none;
+}
+
+.item:focus-visible {
+  outline: 2px solid #4f46e5;
+  outline-offset: -2px;
+}
+
+/* Responsive Design */
+@media (max-width: 640px) {
+  .spacing-relaxed .item {
+    padding: 0.75rem 1rem;
+  }
+
+  .size-lg {
+    font-size: 1rem;
+  }
+}
+
+/* Animation */
+.item {
+  transition: background-color 0.2s ease-in-out,
+              color 0.2s ease-in-out,
+              opacity 0.2s ease-in-out;
+}
+
+/* Active State */
+.selectable .item:not(.disabled):active {
+  background-color: #c7d2fe;
+  transform: scale(0.98);
+} 
