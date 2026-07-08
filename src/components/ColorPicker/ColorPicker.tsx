@@ -53,10 +53,10 @@ export const ColorPicker: React.FC<ColorPickerProps> = ({
 
   // Convert HSV to HEX
   function hsvToHex(h: number, s: number, v: number) {
-    let f = (n: number, k = (n + h / 60) % 6) => v - v * s * Math.max(Math.min(k, 4 - k, 1), 0);
-    let r = Math.round(f(5) * 255);
-    let g = Math.round(f(3) * 255);
-    let b = Math.round(f(1) * 255);
+    const f = (n: number, k = (n + h / 60) % 6) => v - v * s * Math.max(Math.min(k, 4 - k, 1), 0);
+    const r = Math.round(f(5) * 255);
+    const g = Math.round(f(3) * 255);
+    const b = Math.round(f(1) * 255);
     return (
       '#' +
       [r, g, b]
@@ -99,9 +99,9 @@ export const ColorPicker: React.FC<ColorPickerProps> = ({
     if (!ctx) return;
     // Horizontal: Saturation (0-1), Vertical: Value (1-0)
     for (let y = 0; y < spectrumHeight; y++) {
-      let v = 1 - y / spectrumHeight;
+      const v = 1 - y / spectrumHeight;
       for (let x = 0; x < spectrumWidth; x++) {
-        let s = x / spectrumWidth;
+        const s = x / spectrumWidth;
         ctx.fillStyle = hsvToHex(hue, s, v);
         ctx.fillRect(x, y, 1, 1);
       }
@@ -113,8 +113,8 @@ export const ColorPicker: React.FC<ColorPickerProps> = ({
     const rect = e.currentTarget.getBoundingClientRect();
     const x = e.clientX - rect.left;
     const y = e.clientY - rect.top;
-    let s = Math.min(Math.max(x / spectrumWidth, 0), 1);
-    let v = 1 - Math.min(Math.max(y / spectrumHeight, 0), 1);
+    const s = Math.min(Math.max(x / spectrumWidth, 0), 1);
+    const v = 1 - Math.min(Math.max(y / spectrumHeight, 0), 1);
     const hex = hsvToHex(hue, s, v);
     setSpectrumColor(hex);
     setCustomColor(hex); // Update input value
@@ -185,8 +185,8 @@ export const ColorPicker: React.FC<ColorPickerProps> = ({
                   const rect = (e.target as HTMLCanvasElement).getBoundingClientRect();
                   const x = ev.clientX - rect.left;
                   const y = ev.clientY - rect.top;
-                  let s = Math.min(Math.max(x / spectrumWidth, 0), 1);
-                  let v = 1 - Math.min(Math.max(y / spectrumHeight, 0), 1);
+                  const s = Math.min(Math.max(x / spectrumWidth, 0), 1);
+                  const v = 1 - Math.min(Math.max(y / spectrumHeight, 0), 1);
                   const hex = hsvToHex(hue, s, v);
                   setSpectrumColor(hex);
                   setCustomColor(hex); // Update input value

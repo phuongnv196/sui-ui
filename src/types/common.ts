@@ -14,18 +14,18 @@ export interface BaseProps {
   children?: React.ReactNode;
 }
 
-export type WithColor<T = {}> = T & {
+export type WithColor<T = Record<string, unknown>> = T & {
   color?: 'primary' | 'secondary' | 'success' | 'info' | 'warning' | 'danger';
 };
 
-export type WithSize<T = {}> = T & {
+export type WithSize<T = Record<string, unknown>> = T & {
   size?: Size;
 };
 
-export type WithVariant<T = {}> = T & {
+export type WithVariant<T = Record<string, unknown>> = T & {
   variant?: 'solid' | 'outline' | 'subtle' | 'ghost' | 'link';
 };
 
-export type WithPosition<T = {}> = T & {
+export type WithPosition<T = Record<string, unknown>> = T & {
   position?: Position;
 }; 

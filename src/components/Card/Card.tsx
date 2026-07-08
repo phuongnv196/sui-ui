@@ -8,9 +8,9 @@ export interface CardProps extends BaseProps {
   shadow?: 'none' | 'sm' | 'md' | 'lg';
 }
 
-export interface CardHeaderProps extends BaseProps {}
-export interface CardBodyProps extends BaseProps {}
-export interface CardFooterProps extends BaseProps {}
+export type CardHeaderProps = BaseProps;
+export type CardBodyProps = BaseProps;
+export type CardFooterProps = BaseProps;
 
 export const Card: React.FC<CardProps> & {
   Header: React.FC<CardHeaderProps>;

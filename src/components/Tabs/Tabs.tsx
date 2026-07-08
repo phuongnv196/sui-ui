@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState, useRef, useEffect, useCallback } from 'react';
 import type { BaseProps } from '../../types/common';
 import styles from './Tabs.module.css';
 
@@ -37,7 +37,7 @@ export const Tabs: React.FC<TabsProps> = ({
   const tabsRef = useRef<HTMLDivElement>(null);
   const activeTabRef = useRef<HTMLButtonElement>(null);
 
-  const updateIndicator = () => {
+  const updateIndicator = useCallback(() => {
     if (variant !== 'line' || !activeTabRef.current || !tabsRef.current) return;
 
     const tabsRect = tabsRef.current.getBoundingClientRect();
@@ -47,13 +47,13 @@ export const Tabs: React.FC<TabsProps> = ({
       width: `${activeTabRect.width}px`,
       transform: `translateX(${activeTabRect.left - tabsRect.left}px)`
     });
-  };
+  }, [variant]);
 
   useEffect(() => {
     updateIndicator();
     window.addEventListener('resize', updateIndicator);
     return () => window.removeEventListener('resize', updateIndicator);
-  }, [activeId, variant]);
+  }, [activeId, variant, updateIndicator]);
 
   const handleTabClick = (item: TabItem) => {
     if (item.disabled) return;
