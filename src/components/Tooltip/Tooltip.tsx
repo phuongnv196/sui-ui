@@ -1,4 +1,4 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState, useRef, useEffect, useCallback } from 'react';
 import type { BaseProps, WithColor } from '../../types/common';
 import styles from './Tooltip.module.css';
 
@@ -32,7 +32,7 @@ export const Tooltip: React.FC<TooltipProps> = ({
   const tooltipRef = useRef<HTMLDivElement>(null);
   const timeoutRef = useRef<number | null>(null);
 
-  const updatePosition = () => {
+  const updatePosition = useCallback(() => {
     if (!triggerRef.current || !tooltipRef.current) return;
 
     const triggerRect = triggerRef.current.getBoundingClientRect();
@@ -63,7 +63,7 @@ export const Tooltip: React.FC<TooltipProps> = ({
     }
 
     setCoords({ top, left });
-  };
+  }, [position]);
 
   const showTooltip = () => {
     if (delay) {
@@ -95,7 +95,7 @@ export const Tooltip: React.FC<TooltipProps> = ({
         window.removeEventListener('resize', handleScroll);
       };
     }
-  }, [isVisible]);
+  }, [isVisible, updatePosition]);
 
   const tooltipClass = [
     styles.tooltip,

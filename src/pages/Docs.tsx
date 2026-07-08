@@ -20,7 +20,6 @@ import { ButtonExamples } from './components/ButtonExamples';
 
 import { CodeExamples } from './components/CodeExamples';
 import { TextEditorExamples } from './components/TextEditorExamples';
-import Icon from '../components/Icon/Icon';
 
 interface ComponentSection {
   id: string;

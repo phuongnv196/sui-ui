@@ -26,8 +26,9 @@ export const TextEditor: React.FC = () => {
     const input = document.createElement('input');
     input.type = 'file';
     input.accept = 'image/*';
-    input.onchange = async (e: any) => {
-      const file = e.target.files && e.target.files[0];
+    input.onchange = async (e: Event) => {
+      const target = e.target as HTMLInputElement;
+      const file = target.files && target.files[0];
       if (!file) return;
       const reader = new FileReader();
       reader.onload = (ev) => {
@@ -66,16 +67,6 @@ export const TextEditor: React.FC = () => {
   const handleLink = () => {
     const url = prompt('Nhập URL:');
     if (url) exec('createLink', url);
-  };
-
-  // Font size handler
-  const handleFontSize = (e: React.ChangeEvent<HTMLSelectElement>) => {
-    exec('fontSize', e.target.value);
-  };
-
-  // Font family handler
-  const handleFont = (e: React.ChangeEvent<HTMLSelectElement>) => {
-    exec('fontName', e.target.value);
   };
 
   // Color handler

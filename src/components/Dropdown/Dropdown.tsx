@@ -80,7 +80,9 @@ export const Dropdown: React.FC<DropdownProps> = ({
   const handleTriggerClick = () => {
     if (!disabled) {
       setIsOpen(!isOpen);
-      onOpenChange && onOpenChange(!isOpen);
+      if (onOpenChange) {
+        onOpenChange(!isOpen);
+      }
     }
   };
 
