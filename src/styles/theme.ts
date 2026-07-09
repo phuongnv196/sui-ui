@@ -1,5 +1,5 @@
 export const themeColors = {
-  primary: '#4f46e5',    // Indigo đậm
+  primary: '#4f46e5',    // Dark Indigo
   secondary: '#64748b',  // Slate gray
   success: '#10b981',    // Emerald
   info: '#38bdf8',       // Sky blue

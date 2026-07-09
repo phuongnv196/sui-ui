@@ -6,10 +6,10 @@ export function ColorPickerExamples() {
   return (
     <div style={{ maxWidth: 400, margin: '0 auto', padding: 24 }}>
       <h2>ColorPicker Component Example</h2>
-      <p>Chọn màu sắc cho nội dung hoặc giao diện.</p>
-      <ColorPicker value={color} onChange={setColor} label="Chọn màu" />
+      <p>Select colors for content or UI.</p>
+      <ColorPicker value={color} onChange={setColor} label="Select color" />
       <div style={{ marginTop: 16, fontSize: 16 }}>
-        <span>Màu đã chọn: </span>
+        <span>Selected color: </span>
         <span style={{ display: 'inline-block', width: 24, height: 24, background: color, border: '1px solid #e2e8f0', borderRadius: 4, verticalAlign: 'middle' }} />
         <span style={{ marginLeft: 8 }}>{color}</span>
       </div>
