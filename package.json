@@ -36,7 +36,7 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "build:lib": "vite build --config vite.config.lib.ts && npm run copy:readme",
-    "copy:readme": "copy README-package.md dist\\README.md",
+    "copy:readme": "cp README.md dist/README.md",
     "lint": "eslint .",
     "preview": "vite preview",
     "prepublishOnly": "npm run build:lib",
