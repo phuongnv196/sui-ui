@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Progress } from '../../components/Progress/Progress';
 
 export function ProgressExamples() {

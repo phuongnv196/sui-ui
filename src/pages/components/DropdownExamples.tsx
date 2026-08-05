@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Dropdown } from '../../components/Dropdown/Dropdown';
 import { Button } from '../../components/Button/Button';
 

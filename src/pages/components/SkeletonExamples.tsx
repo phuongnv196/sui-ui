@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Skeleton, SkeletonText, SkeletonCard, SkeletonList } from '../../components/Skeleton/Skeleton';
 
 export function SkeletonExamples() {

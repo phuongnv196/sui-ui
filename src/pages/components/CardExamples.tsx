@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Card } from '../../components/Card/Card';
 import { Button } from '../../components/Button/Button';
 import { Grid } from '../../components/Layout/Grid';

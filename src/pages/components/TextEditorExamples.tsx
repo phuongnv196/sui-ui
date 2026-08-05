@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { TextEditor } from '../../components/TextEditor/TextEditor';
 
 export function TextEditorExamples() {

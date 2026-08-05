@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Pagination } from '../../components/Pagination/Pagination';
 
 export function PaginationExamples() {
@@ -7,8 +7,8 @@ export function PaginationExamples() {
     <section style={{ marginTop: '2rem' }}>
       <h2>Pagination</h2>
       <Pagination
-        total={10}zz
-        page={currentPage}
+        totalPages={10}
+        currentPage={currentPage}
         onChange={setCurrentPage}
       />
     </section>
