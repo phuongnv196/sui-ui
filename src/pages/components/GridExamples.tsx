@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Grid } from '../../components/Layout/Grid';
 import { Container } from '../../components/Layout/Container';
 

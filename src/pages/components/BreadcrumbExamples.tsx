@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Breadcrumb } from '../../components/Breadcrumb/Breadcrumb';
 
 export function BreadcrumbExamples() {
@@ -7,9 +7,9 @@ export function BreadcrumbExamples() {
       <h2>Breadcrumbs</h2>
       <Breadcrumb
         items={[
-          { label: 'Home', href: '/' },
-          { label: 'Library', href: '/library' },
-          { label: 'Data', href: '/library/data', active: true }
+          { id: 'home', label: 'Home', href: '/' },
+          { id: 'library', label: 'Library', href: '/library' },
+          { id: 'data', label: 'Data', href: '/library/data', isCurrent: true }
         ]}
       />
     </section>

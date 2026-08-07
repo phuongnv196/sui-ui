@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Tag } from '../../components/Tag/Tag';
 
 export function TagExamples() {
